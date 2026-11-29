@@ -1,2 +1,0 @@
-# SpringBootStudentManagement
-SpringBootStudentManagement
